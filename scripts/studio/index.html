@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutter Studio</title>
+<link rel="stylesheet" href="/style.css">
+<style id="fontfaces"></style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand"><span class="brand-a">Cutter</span> <span class="brand-b">Studio</span></div>
+  <button class="vid-btn" id="btnPick" title="Anderes Video öffnen">
+    <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 6h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm13 4 5-3v10l-5-3z" fill="currentColor"/></svg>
+    <span id="vidName">Video wählen …</span>
+  </button>
+  <div class="top-info" id="topInfo"></div>
+  <div class="spacer"></div>
+  <span class="save-state" id="saveState"></span>
+  <button class="btn ghost" id="btnUndo" title="Rückgängig (Strg+Z)">↶</button>
+  <button class="btn ghost" id="btnRedo" title="Wiederholen (Strg+Umschalt+Z)">↷</button>
+  <label class="toggle" title="Beim Schaufenster den Ton des Videos abspielen"><input type="checkbox" id="demoSound"><i></i>Ton</label>
+  <select id="demoVariant" class="mini-select" title="Welche Vorführung"><option value="v1">Variante 1 · warm &amp; elegant</option><option value="v2">Variante 2 · kühl, mit Handschnitt</option></select>
+  <button class="btn" id="btnDemo" title="Das Studio führt sich selbst vor, zum Abfilmen (Esc beendet)">Schaufenster</button>
+  <button class="btn ghost" id="btnUpdate" hidden>Update</button>
+  <button class="btn" id="btnStill" title="Echtes Standbild an der Abspielposition rendern">Echtes Standbild</button>
+  <button class="btn" id="btnPreview">Vorschau rendern</button>
+  <button class="btn primary" id="btnExport">Final exportieren</button>
+</header>
+
+<main class="app">
+  <!-- Bibliothek -->
+  <aside class="lib">
+    <div class="panel-h"><span>Effekte</span><span class="count" id="libCount"></span></div>
+    <input class="search" id="libSearch" placeholder="Effekt suchen …" autocomplete="off">
+    <div class="chips" id="libChips"></div>
+    <div class="lib-list" id="libList"></div>
+  </aside>
+
+  <!-- Mitte -->
+  <section class="center">
+    <div class="stagewrap" id="stageWrap">
+      <div class="stage" id="stage">
+        <video id="vid" playsinline preload="auto"></video>
+        <div class="ov" id="ov"></div>
+        <div class="focus-hint" id="focusHint">Klicke ins Bild, um den Zoom-Fokus zu setzen</div>
+      </div>
+    </div>
+
+    <div class="transport">
+      <button class="icon-btn" id="btnPlay" title="Abspielen (Leertaste)">
+        <svg viewBox="0 0 24 24" width="20" height="20" id="icoPlay"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+      </button>
+      <div class="time"><span id="tCur">0:00.0</span><span class="dim"> / </span><span id="tDur">0:00.0</span></div>
+      <label class="toggle" title="Beim Abspielen die herausgeschnittenen Stellen überspringen"><input type="checkbox" id="chkSkip" checked><i></i>Schnitte überspringen</label>
+      <div class="sep"></div>
+      <button class="btn small" id="btnIn" title="Anfang markieren (I)">I · Anfang</button>
+      <button class="btn small" id="btnOut" title="Ende markieren und Stück herausschneiden (O)">O · Ende</button>
+      <button class="btn small" id="btnSugg" title="Pausen automatisch vorschlagen">Pausen finden</button>
+      <div class="spacer"></div>
+      <span class="cut-len" id="cutLen"></span>
+      <div class="zoomctl" title="Zeitleisten-Zoom (Strg + Mausrad)">
+        <button class="icon-btn small" id="zOut">−</button>
+        <input type="range" id="zRange" min="0" max="100" value="40">
+        <button class="icon-btn small" id="zIn">+</button>
+      </div>
+    </div>
+
+    <div class="sugg-bar" id="suggBar" hidden>
+      <span>Pausen ab</span>
+      <input type="range" id="sgMin" min="0.25" max="2" step="0.05" value="0.5"><b id="sgMinV">0,5 s</b>
+      <span>Schwelle</span>
+      <input type="range" id="sgDb" min="-60" max="-20" step="1" value="-40"><b id="sgDbV">-40 dB</b>
+      <span>Rand lassen</span>
+      <input type="range" id="sgPad" min="0" max="0.3" step="0.01" value="0.08"><b id="sgPadV">0,08 s</b>
+      <span class="dim" id="sgInfo"></span>
+      <div class="spacer"></div>
+      <button class="btn small primary" id="sgAll">Alle übernehmen</button>
+      <button class="btn small ghost" id="sgClose">Schließen</button>
+    </div>
+
+    <div class="tl" id="tl">
+      <div class="tl-gutter" id="tlGutter"></div>
+      <div class="tl-scroll" id="tlScroll"><div class="tl-inner" id="tlInner"></div></div>
+    </div>
+  </section>
+
+  <!-- Inspektor -->
+  <aside class="insp">
+    <nav class="tabs" id="inspTabs">
+      <button data-tab="sel" class="on">Auswahl</button>
+      <button data-tab="brand">Marke</button>
+      <button data-tab="caps">Untertitel</button>
+      <button data-tab="export">Export</button>
+    </nav>
+    <div class="insp-body" id="inspBody"></div>
+  </aside>
+</main>
+
+<!-- Video wählen -->
+<div class="modal" id="picker" hidden>
+  <div class="modal-card wide">
+    <div class="modal-h"><h2>Video <i>wählen</i></h2><button class="icon-btn" id="pickClose">✕</button></div>
+    <div class="pick-grid" id="pickGrid"><div class="dim">Lade Videos …</div></div>
+    <div class="pick-path">
+      <input id="pickPath" placeholder="Oder voller Pfad, z. B. C:\Videos\clip.mp4">
+      <button class="btn" id="pickGo">Öffnen</button>
+    </div>
+  </div>
+</div>
+
+<!-- Fortschritt -->
+<div class="modal" id="busy" hidden>
+  <div class="modal-card">
+    <h3 id="busyTitle">Einen Moment …</h3>
+    <div class="bar"><div class="bar-in" id="busyBar"></div></div>
+    <div class="dim" id="busyStage"></div>
+    <pre class="log" id="busyLog"></pre>
+    <div class="row-end"><button class="btn ghost" id="busyCancel">Abbrechen</button></div>
+  </div>
+</div>
+
+<!-- Standbild / Ergebnis -->
+<div class="modal" id="resultModal" hidden>
+  <div class="modal-card result">
+    <div class="modal-h"><h3 id="resTitle"></h3><button class="icon-btn" id="resClose">✕</button></div>
+    <div id="resBody"></div>
+  </div>
+</div>
+
+<div class="demo-cursor" id="demoCursor" hidden><svg width="34" height="34" viewBox="0 0 24 24"><path d="M3 2l7 19 2.6-7.4L20 11z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg><i></i></div>
+
+<div class="demo-banner" id="demoBanner" hidden>
+  <div class="db-title"></div><div class="db-sub"></div><div class="db-dots"></div>
+  <button class="btn small ghost" id="demoStop">Beenden (Esc)</button>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="/core.js"></script>
+<script src="/timeline.js"></script>
+<script src="/fxlive.js"></script>
+<script src="/preview.js"></script>
+<script src="/panels.js"></script>
+<script src="/brand.js"></script>
+<script src="/demo.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "look01",
+  "name": "Blauer Sonnenuntergang",
+  "note": "Gelb, Orange, Dunkelblau",
+  "colors": [
+   "#36688D",
+   "#F3CD05",
+   "#F49F05",
+   "#F18904",
+   "#BDA589"
+  ]
+ },
+ {
+  "id": "look02",
+  "name": "Klassisch und Retro",
+  "note": "Dunkelgrau, Cyan, Dunkelrot, Orange",
+  "colors": [
+   "#A7414A",
+   "#282726",
+   "#6A8A82",
+   "#A37C27",
+   "#563838"
+  ]
+ },
+ {
+  "id": "look03",
+  "name": "Schimmernder Blautönen und Grüns",
+  "note": "Blau, Gelb, gedämpftes Orange",
+  "colors": [
+   "#0444BF",
+   "#0584F2",
+   "#0AAFF1",
+   "#EDF259",
+   "#A79674"
+  ]
+ },
+ {
+  "id": "look04",
+  "name": "Sonnenuntergang über einem Sumpf",
+  "note": "Dunkelblau, Gelb, Orange, Rot",
+  "colors": [
+   "#6465A5",
+   "#6975A6",
+   "#F3E96B",
+   "#F28A30",
+   "#F05837"
+  ]
+ },
+ {
+  "id": "look05",
+  "name": "Mediterraner Blautönen",
+  "note": "Graublau, Dunkelblau, Braun",
+  "colors": [
+   "#ABA6BF",
+   "#595775",
+   "#583E2E",
+   "#F1E0D6",
+   "#BF988F"
+  ]
+ },
+ {
+  "id": "look06",
+  "name": "Exotische Orchideen",
+  "note": "Blautöne, Cyan, Orange",
+  "colors": [
+   "#192E5B",
+   "#1D65A6",
+   "#72A2C0",
+   "#00743F",
+   "#F2A104"
+  ]
+ },
+ {
+  "id": "look07",
+  "name": "Anspruchsvoll und ruhig",
+  "note": "Gedämpfte elegante Töne",
+  "colors": [
+   "#040C0E",
+   "#132226",
+   "#525B56",
+   "#BE9063",
+   "#A4978E"
+  ]
+ },
+ {
+  "id": "look08",
+  "name": "Magentas und Gelbe",
+  "note": "Magenta, Gelb, Oliv",
+  "colors": [
+   "#DAA2DA",
+   "#DBB4DA",
+   "#DE8CF0",
+   "#BED905",
+   "#93A806"
+  ]
+ },
+ {
+  "id": "look09",
+  "name": "Blaue Berggipfel und Wolken",
+  "note": "Blautöne, Senfgelb, helles Graurosa",
+  "colors": [
+   "#A4A4BF",
+   "#16235A",
+   "#2A3457",
+   "#888C46",
+   "#F2EAED"
+  ]
+ },
+ {
+  "id": "look10",
+  "name": "Orange Sonnenuntergang",
+  "note": "Rosa, Violett, Rot, Orange",
+  "colors": [
+   "#A3586D",
+   "#5C4A72",
+   "#F3B05A",
+   "#F4874B",
+   "#F46A4E"
+  ]
+ },
+ {
+  "id": "look11",
+  "name": "Vintage 1950er Jahre",
+  "note": "Gedämpftes Blau, Orange, Cyan, Gelb",
+  "colors": [
+   "#80ADD7",
+   "#0ABDA0",
+   "#EBF2EA",
+   "#D4DCA9",
+   "#BF9D7A"
+  ]
+ },
+ {
+  "id": "look12",
+  "name": "Lebhaft und Retro",
+  "note": "Rot, Pink, Orange",
+  "colors": [
+   "#C0334D",
+   "#D6618F",
+   "#F3D4A0",
+   "#F1931B",
+   "#8F715B"
+  ]
+ },
+ {
+  "id": "look13",
+  "name": "Zierrot und Gelb",
+  "note": "Dunkelrot, Gelb, Orange",
+  "colors": [
+   "#270101",
+   "#720017",
+   "#D8D583",
+   "#D9AC2A",
+   "#763F02"
+  ]
+ },
+ {
+  "id": "look14",
+  "name": "Türkis und Rot",
+  "note": "Blau, Cyan, Rot",
+  "colors": [
+   "#04060F",
+   "#03353E",
+   "#0294A5",
+   "#A79C93",
+   "#C1403D"
+  ]
+ },
+ {
+  "id": "look15",
+  "name": "Blauer Sonnentau",
+  "note": "Blau, Dunkelrot, Braun",
+  "colors": [
+   "#752333",
+   "#0438A3",
+   "#05328E",
+   "#043D8C",
+   "#8E5C1D"
+  ]
+ },
+ {
+  "id": "look16",
+  "name": "Klassische 70er Jahre",
+  "note": "70er-Jahre-Retrofarben",
+  "colors": [
+   "#1F1641",
+   "#012172",
+   "#0486DB",
+   "#05ACD3",
+   "#BBBF95"
+  ]
+ },
+ {
+  "id": "look17",
+  "name": "Gotische Architektur",
+  "note": "Kühle Architekturfarben",
+  "colors": [
+   "#6C6B74",
+   "#2E303E",
+   "#9199BE",
+   "#54678F",
+   "#212624"
+  ]
+ },
+ {
+  "id": "look18",
+  "name": "Feurige rote Landschaft",
+  "note": "Schwarz und Rottöne",
+  "colors": [
+   "#594346",
+   "#212027",
+   "#F22F08",
+   "#8D2F23",
+   "#561E18"
+  ]
+ },
+ {
+  "id": "look19",
+  "name": "Städtische Skyline",
+  "note": "Moderne Stadtfarben",
+  "colors": [
+   "#522E75",
+   "#02080F",
+   "#52591F",
+   "#A3765D",
+   "#714E3D"
+  ]
+ },
+ {
+  "id": "look20",
+  "name": "Natürliche Eleganz",
+  "note": "Natürliche, dezente Töne",
+  "colors": [
+   "#1B1924",
+   "#B5C1B4",
+   "#DCD9C6",
+   "#74593D",
+   "#3F3232"
+  ]
+ },
+ {
+  "id": "look21",
+  "name": "Sommerblaubeeren",
+  "note": "Violett, Pink, Gelb",
+  "colors": [
+   "#D50B53",
+   "#F4F3F4",
+   "#A882C1",
+   "#824CA7",
+   "#B9C406"
+  ]
+ },
+ {
+  "id": "look22",
+  "name": "Auf dem Dock der Bucht",
+  "note": "Maritime kühle Farben",
+  "colors": [
+   "#C2D3DA",
+   "#81A3A7",
+   "#585A56",
+   "#F1F3F2",
+   "#272424"
+  ]
+ },
+ {
+  "id": "look23",
+  "name": "Erdige Grüns",
+  "note": "Olive und Braun",
+  "colors": [
+   "#776B04",
+   "#423A01",
+   "#F4D993",
+   "#704404",
+   "#F2ECE1"
+  ]
+ },
+ {
+  "id": "look24",
+  "name": "Altes Auto und Blaue Jeans",
+  "note": "Dunkelblau, Dunkelgrün, Gelb, Rot",
+  "colors": [
+   "#1C2C58",
+   "#415939",
+   "#F4F2B1",
+   "#F3EFCA",
+   "#8A5D59"
+  ]
+ },
+ {
+  "id": "look25",
+  "name": "Beeren in Hülle und Fülle",
+  "note": "Beerige Rot- und Violetttöne",
+  "colors": [
+   "#BB1924",
+   "#EE6C81",
+   "#F092A5",
+   "#777CA8",
+   "#AFBADC"
+  ]
+ },
+ {
+  "id": "look26",
+  "name": "Erfrischend und belebend",
+  "note": "Lebhaftes Natur-Farbschema",
+  "colors": [
+   "#003D73",
+   "#0878A4",
+   "#1ECFD6",
+   "#EDD170",
+   "#C05640"
+  ]
+ },
+ {
+  "id": "look27",
+  "name": "Gelassen und entspannend",
+  "note": "Gedämpfte Grüntöne und Grau",
+  "colors": [
+   "#5C3D46",
+   "#5C868D",
+   "#99BFAA",
+   "#C8D6CA",
+   "#E7F5DE"
+  ]
+ },
+ {
+  "id": "look28",
+  "name": "Aqua-Grün",
+  "note": "Cyan und Limettengrün",
+  "colors": [
+   "#55D9C0",
+   "#C7F6EC",
+   "#107050",
+   "#02231C",
+   "#4DD8AD"
+  ]
+ },
+ {
+  "id": "look29",
+  "name": "Sommerurlaub",
+  "note": "Blau, Beige, Braun",
+  "colors": [
+   "#728CA3",
+   "#73C0F4",
+   "#E6EFF3",
+   "#F3E4C6",
+   "#8F4F06"
+  ]
+ },
+ {
+  "id": "look30",
+  "name": "Zwielichtmond",
+  "note": "Orange und Schwarz",
+  "colors": [
+   "#07000E",
+   "#EECC8D",
+   "#F08B33",
+   "#D75404",
+   "#8A2C02"
+  ]
+ },
+ {
+  "id": "look31",
+  "name": "Schweizer Wiesen",
+  "note": "Dunkelblau, Gold, Bronze, Rosa",
+  "colors": [
+   "#BD3E85",
+   "#182657",
+   "#121F40",
+   "#D59B2D",
+   "#8D541E"
+  ]
+ },
+ {
+  "id": "look32",
+  "name": "Tropische wild lebende Tiere",
+  "note": "Lebhafte Tropenfarben",
+  "colors": [
+   "#7B8937",
+   "#6B7436",
+   "#F4D9C1",
+   "#D72F01",
+   "#F09E8C"
+  ]
+ },
+ {
+  "id": "look33",
+  "name": "Kinderspiel",
+  "note": "Dunkelblau, Rot, Orange",
+  "colors": [
+   "#D75B66",
+   "#23345C",
+   "#F1BA48",
+   "#BD8A44",
+   "#BFAFA0"
+  ]
+ },
+ {
+  "id": "look34",
+  "name": "Sonnenuntergang in Hamburg",
+  "note": "Dunkelrot, Orange, Graublau",
+  "colors": [
+   "#582A20",
+   "#BE7052",
+   "#F1DED1",
+   "#F2C083",
+   "#9499A6"
+  ]
+ },
+ {
+  "id": "look35",
+  "name": "Zitrone im Wasser",
+  "note": "Gelb, Oliv, Schwarz, Grauviolett",
+  "colors": [
+   "#F4ED71",
+   "#8A8604",
+   "#CAC7D7",
+   "#04030C",
+   "#383140"
+  ]
+ },
+ {
+  "id": "look36",
+  "name": "Inspirierend und romantisch",
+  "note": "Dunkelrosa, Violett, Rot",
+  "colors": [
+   "#A3445D",
+   "#8D2D56",
+   "#0D050E",
+   "#2B193E",
+   "#D53C3C"
+  ]
+ },
+ {
+  "id": "look37",
+  "name": "Flussufer London",
+  "note": "Braun, Orange, Graurot",
+  "colors": [
+   "#24150E",
+   "#3F2A1D",
+   "#8E6248",
+   "#8C7462",
+   "#F2EBE9"
+  ]
+ },
+ {
+  "id": "look38",
+  "name": "Schwarz und Hellorange",
+  "note": "Orange, Schwarz, dunkles Gelbgrün",
+  "colors": [
+   "#10000C",
+   "#515B51",
+   "#8C7547",
+   "#EFA747",
+   "#DAC6AC"
+  ]
+ },
+ {
+  "id": "look39",
+  "name": "Indische Felder",
+  "note": "Grüntöne und helles Rot",
+  "colors": [
+   "#F1445B",
+   "#65734B",
+   "#94A453",
+   "#D9C3B1",
+   "#F03625"
+  ]
+ },
+ {
+  "id": "look40",
+  "name": "Jazz-Nacht",
+  "note": "Kontrastreiche Jazzfarben",
+  "colors": [
+   "#C59CDB",
+   "#DFD0F1",
+   "#A67B04",
+   "#F3EED6",
+   "#701B05"
+  ]
+ },
+ {
+  "id": "look41",
+  "name": "Hell und energisch",
+  "note": "Kühle Farben und weiches Rot",
+  "colors": [
+   "#000D29",
+   "#118C8B",
+   "#BCA18D",
+   "#F2746B",
+   "#F14D49"
+  ]
+ },
+ {
+  "id": "look42",
+  "name": "Erdig und natürlich",
+  "note": "Blattgrün und Braun",
+  "colors": [
+   "#E4EBF2",
+   "#52733B",
+   "#84A45A",
+   "#818A6F",
+   "#715E4E"
+  ]
+ },
+ {
+  "id": "look43",
+  "name": "Tschechische Architektur",
+  "note": "Bunte Fassadenfarben",
+  "colors": [
+   "#14325C",
+   "#5398D9",
+   "#F4E3B1",
+   "#D96B0C",
+   "#A53A3B"
+  ]
+ },
+ {
+  "id": "look44",
+  "name": "Blauer Akzent",
+  "note": "Grautöne und sanftes Blau",
+  "colors": [
+   "#8ED3F4",
+   "#E4EBF2",
+   "#328DAA",
+   "#8A8683",
+   "#5A4D4C"
+  ]
+ },
+ {
+  "id": "look45",
+  "name": "Kaleidoskop-Illusionen",
+  "note": "Limettengrün, Braun, Pfirsich",
+  "colors": [
+   "#5AA382",
+   "#78D6AC",
+   "#BDA728",
+   "#704307",
+   "#F7B178"
+  ]
+ },
+ {
+  "id": "look46",
+  "name": "Winter-Scheune",
+  "note": "Kühle Blautöne und Dunkelrot",
+  "colors": [
+   "#E0E8F0",
+   "#51A2D9",
+   "#53C0F0",
+   "#B9E5F3",
+   "#8A140E"
+  ]
+ },
+ {
+  "id": "look47",
+  "name": "Hell und fruchtig",
+  "note": "Fruchtige warme und kühle Töne",
+  "colors": [
+   "#D9DCD8",
+   "#9BA747",
+   "#F29D4B",
+   "#D57030",
+   "#8B281F"
+  ]
+ },
+ {
+  "id": "look48",
+  "name": "Lila Knoblauch",
+  "note": "Rot, graustichiges Magenta, Dunkelrot",
+  "colors": [
+   "#BE3B45",
+   "#F07995",
+   "#F3F1F3",
+   "#A58E87",
+   "#BE302B"
+  ]
+ },
+ {
+  "id": "look49",
+  "name": "Die Farben der Natur",
+  "note": "Blau- und Brauntöne",
+  "colors": [
+   "#253F5B",
+   "#4F728E",
+   "#BE8260",
+   "#D7B095",
+   "#74412B"
+  ]
+ },
+ {
+  "id": "look50",
+  "name": "Orientalische Üppigkeit",
+  "note": "Hellviolett, Blau, Orange, Dunkelblau",
+  "colors": [
+   "#D3D0DA",
+   "#B5B3BE",
+   "#4E7BA7",
+   "#D28F1B",
+   "#A7907F"
+  ]
+ }
+]

@@ -1,0 +1,1600 @@
+{
+ "effects": [
+  {
+   "id": "backdrop-word",
+   "label": "Wort hinter dem Kopf",
+   "group": "Text & Schlagworte",
+   "desc": "Ein riesiges Wort faellt hinter dir ins Bild.",
+   "dur": 2.5,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "FOKUS"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "font",
+     "label": "Schrift",
+     "type": "select",
+     "default": "bold",
+     "options": [
+      [
+       "bold",
+       "Headline-Schrift"
+      ],
+      [
+       "serif",
+       "Akzent-Schrift"
+      ],
+      [
+       "didoneb",
+       "Text-Schrift fett"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huge-strike",
+   "label": "Wort durchgestrichen",
+   "group": "Text & Schlagworte",
+   "desc": "Ein grosses Wort steht hinter dir, dann wird es durchgestrichen.",
+   "dur": 3,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "STRESS"
+    },
+    {
+     "key": "at",
+     "label": "Strich nach (s)",
+     "type": "number",
+     "default": 0.6,
+     "min": 0.2,
+     "max": 5,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "crayon-write",
+   "label": "Wort handgeschrieben",
+   "group": "Text & Schlagworte",
+   "desc": "Ein Wachsstift schreibt dein Wort hinter den Kopf und unterstreicht es.",
+   "dur": 3,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "Klarheit"
+    }
+   ]
+  },
+  {
+   "id": "reject-stamp",
+   "label": "Stempel",
+   "group": "Text & Schlagworte",
+   "desc": "Ein grosser Stempel knallt aufs Bild.",
+   "dur": 2,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Text",
+     "type": "text",
+     "default": "NICHT VON MIR"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "angle",
+     "label": "Winkel",
+     "type": "number",
+     "default": 9,
+     "min": -30,
+     "max": 30,
+     "step": 1
+    },
+    {
+     "key": "y",
+     "label": "Hoehe (0-1)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0,
+     "max": 1,
+     "step": 0.01
+    }
+   ]
+  },
+  {
+   "id": "tape-label",
+   "label": "Klebestreifen",
+   "group": "Text & Schlagworte",
+   "desc": "Ein Klebestreifen mit deiner Zeile landet auf der Brust.",
+   "dur": 3,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Text",
+     "type": "text",
+     "default": "Dein Satz"
+    }
+   ]
+  },
+  {
+   "id": "led-sign",
+   "label": "Leuchtschrift",
+   "group": "Text & Schlagworte",
+   "desc": "Das Licht geht aus, ein LED-Schild tippt sich hinter dir aus.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Weniger|Aber besser"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "push",
+     "label": "Zoom-Push",
+     "type": "number",
+     "default": 1.0,
+     "min": 1,
+     "max": 1.5,
+     "step": 0.05
+    }
+   ]
+  },
+  {
+   "id": "scribble",
+   "label": "Kritzel-Markierungen",
+   "group": "Text & Schlagworte",
+   "desc": "Marker-Kritzel zeichnen sich um dich herum.",
+   "dur": 3,
+   "pos": "side",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Beschriftung",
+     "type": "text",
+     "default": "Wichtig"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "headline-box",
+   "label": "Zwei-Zeilen-Headline",
+   "group": "Text & Schlagworte",
+   "desc": "Punch-in mit Headline, die zweite Zeile in einer Box.",
+   "dur": 3,
+   "pos": "above",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Das Problem|ist nicht Zeit"
+    },
+    {
+     "key": "zoom",
+     "label": "Zoom",
+     "type": "number",
+     "default": 1.15,
+     "min": 1,
+     "max": 1.5,
+     "step": 0.05
+    }
+   ]
+  },
+  {
+   "id": "split-headline",
+   "label": "Headline-Karte schiebt dich nach unten",
+   "group": "Text & Schlagworte",
+   "desc": "Eine Headline-Karte faehrt von oben ein und schiebt dich in die untere Haelfte.",
+   "dur": 4,
+   "pos": "above",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Drei Fehler|die dich Kunden kosten"
+    },
+    {
+     "key": "hl",
+     "label": "Hervorgehobenes Wort",
+     "type": "text",
+     "default": "Kunden"
+    },
+    {
+     "key": "pill",
+     "label": "Pille",
+     "type": "text",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "red-collage",
+   "label": "Collage mit Riesenwort",
+   "group": "Text & Schlagworte",
+   "desc": "Schwarz-weiss, riesiges Wort dahinter, drei Zeilen knallen rein.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Riesenwort",
+     "type": "text",
+     "default": "STOP"
+    },
+    {
+     "key": "lines",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Nicht noch ein|Plan|der liegen bleibt"
+    },
+    {
+     "key": "tag",
+     "label": "Tag",
+     "type": "text",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "pastel-word",
+   "label": "Pastell-Raum mit Wort",
+   "group": "Text & Schlagworte",
+   "desc": "Weicher Hintergrund, grosses Wort hinter dir, Profilkarte wird gefolgt.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "LEICHT"
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "handle",
+     "label": "Handle",
+     "type": "text",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "cover-star",
+   "label": "Magazin-Cover",
+   "group": "Text & Schlagworte",
+   "desc": "Du wirst zum Magazin-Cover, Titel hinter dem Kopf.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Titel",
+     "type": "text",
+     "default": "ELLE"
+    },
+    {
+     "key": "lines",
+     "label": "Cover-Zeilen",
+     "type": "lines",
+     "default": "Das Interview|Neu denken|Mut"
+    },
+    {
+     "key": "issue",
+     "label": "Ausgabe",
+     "type": "text",
+     "default": "Nr. 11"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "look",
+     "label": "Look",
+     "type": "select",
+     "default": "",
+     "options": [
+      [
+       "",
+       "Standard"
+      ],
+      [
+       "editorial",
+       "Editorial"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "match-cut",
+   "label": "Match-Cut Seiten",
+   "group": "Text & Schlagworte",
+   "desc": "Nachrichtenseiten schneiden auf ein Wort, hinter dem Kopf fixiert.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": true,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "Reels"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "headline-wall",
+   "label": "Headline-Wand",
+   "group": "Text & Schlagworte",
+   "desc": "Eine Wand aus Headline-Karten baut sich hinter dir auf, davor eine Gesamtzahl.",
+   "dur": 5,
+   "pos": "behind",
+   "brand": true,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Headline::Meta",
+     "type": "lines",
+     "default": "Das ist der Titel::DEINE MARKE|Zweiter Titel::Mindset"
+    },
+    {
+     "key": "total",
+     "label": "Gesamtzahl",
+     "type": "text",
+     "default": "12"
+    },
+    {
+     "key": "label",
+     "label": "Beschriftung",
+     "type": "text",
+     "default": "Minuten *selbst* geschnitten"
+    },
+    {
+     "key": "count",
+     "label": "Karten",
+     "type": "number",
+     "default": 12,
+     "min": 4,
+     "max": 24,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "checklist",
+   "label": "Checkliste (Glas)",
+   "group": "Listen & Widgets",
+   "desc": "Aufgabenliste unter dem Kinn: jeder Schritt dreht, dann Haken.",
+   "dur": 5,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Schritte",
+     "type": "lines",
+     "default": "Eins|Zwei|Drei"
+    },
+    {
+     "key": "title",
+     "label": "Titel",
+     "type": "text",
+     "default": "Währenddessen"
+    },
+    {
+     "key": "ticks",
+     "label": "Haken bei (Sek.)",
+     "type": "times",
+     "default": "",
+     "hint": "leer = gleichmaessig",
+     "mode": "abs"
+    }
+   ]
+  },
+  {
+   "id": "todo",
+   "label": "To-do-Karte",
+   "group": "Listen & Widgets",
+   "desc": "Checklisten-Karte neben dem Kopf, hakt beim Sprechen ab.",
+   "dur": 5,
+   "pos": "side",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Punkte",
+     "type": "lines",
+     "default": "Hook|Story|Angebot"
+    },
+    {
+     "key": "title",
+     "label": "Titel",
+     "type": "text",
+     "default": "To-do"
+    },
+    {
+     "key": "ticks",
+     "label": "Haken bei (Sek.)",
+     "type": "times",
+     "default": "",
+     "hint": "leer = gleichmaessig",
+     "mode": "abs"
+    }
+   ]
+  },
+  {
+   "id": "apple-toggles",
+   "label": "iPhone-Schalter",
+   "group": "Listen & Widgets",
+   "desc": "Eine Einstellungs-Karte schaltet Zeile fuer Zeile auf an.",
+   "dur": 4,
+   "pos": "above",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Ruhe|Klarheit|Zeit"
+    },
+    {
+     "key": "ticks",
+     "label": "Schalten bei (Sek.)",
+     "type": "times",
+     "default": "",
+     "hint": "leer = automatisch",
+     "mode": "rel"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "liquid-glass-graph",
+   "label": "Glas-Kurve mit Zahl",
+   "group": "Listen & Widgets",
+   "desc": "Glas-Karte: Kurve steigt, Zahl zaehlt hoch.",
+   "dur": 4,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Beschriftung",
+     "type": "text",
+     "default": "Reichweite"
+    },
+    {
+     "key": "from",
+     "label": "Von",
+     "type": "text",
+     "default": "12K"
+    },
+    {
+     "key": "to",
+     "label": "Bis",
+     "type": "text",
+     "default": "197K"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "look",
+     "label": "Look",
+     "type": "select",
+     "default": "",
+     "options": [
+      [
+       "",
+       "Standard"
+      ],
+      [
+       "bento",
+       "Bento"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "over-the-shoulder-zoom",
+   "label": "Ecken-Zoom mit zwei Grafiken",
+   "group": "Listen & Widgets",
+   "desc": "Kamera schiebt in eine Ecke, Glas-Grafik poppt neben dem Kopf, dann die andere Ecke.",
+   "dur": 7,
+   "pos": "side",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zwei Beschriftungen",
+     "type": "lines",
+     "default": "Follower|Aufrufe"
+    },
+    {
+     "key": "to",
+     "label": "Zwei Zahlen",
+     "type": "lines",
+     "default": "197K|672K"
+    },
+    {
+     "key": "zoom",
+     "label": "Zoom",
+     "type": "number",
+     "default": 2.0,
+     "min": 1.2,
+     "max": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "glass-widgets",
+   "label": "Glas-Widgets",
+   "group": "Listen & Widgets",
+   "desc": "Milchglas-Widgets und Mini-Artefakte schweben um den Kopf.",
+   "dur": 5,
+   "pos": "side",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Grosse Zahl",
+     "type": "text",
+     "default": "1.2K"
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "handle",
+     "label": "Handle",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "look",
+     "label": "Look",
+     "type": "select",
+     "default": "",
+     "options": [
+      [
+       "",
+       "Voll"
+      ],
+      [
+       "simple",
+       "Schlicht (3 Widgets)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "library-widget",
+   "label": "Bibliothek-Widget",
+   "group": "Listen & Widgets",
+   "desc": "Glas-Widget mit Kachel-Mosaik neben dem Kopf.",
+   "dur": 4,
+   "pos": "side",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Text",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "title",
+     "label": "Titel",
+     "type": "text",
+     "default": "Bibliothek"
+    }
+   ]
+  },
+  {
+   "id": "the-bill",
+   "label": "Kassenbon",
+   "group": "Listen & Widgets",
+   "desc": "Anweisungen werden wie ein Kassenbon gedruckt.",
+   "dur": 5,
+   "pos": "above",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zeilen",
+     "type": "lines",
+     "default": "Hook schreiben|Szenen planen|Posten"
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Editing-Timeline",
+   "group": "Listen & Widgets",
+   "desc": "Dunkler Film-Look mit Timeline, REC-Timecode und Playhead.",
+   "dur": 5,
+   "pos": "full",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Titel",
+     "type": "text",
+     "default": "Rohschnitt"
+    },
+    {
+     "key": "sub",
+     "label": "Untertitel",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "tc",
+     "label": "Timecode",
+     "type": "text",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "tier-list",
+   "label": "Tier-Liste",
+   "group": "Listen & Widgets",
+   "desc": "Eine Tier-Liste faellt ein, ein Begriff fliegt in die oberste Stufe.",
+   "dur": 5,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "title",
+     "label": "Titel",
+     "type": "text",
+     "default": "Die *Reihenfolge*"
+    },
+    {
+     "key": "items",
+     "label": "Begriffe (je Zeile eins)",
+     "type": "lines",
+     "default": "Idee|Skript|Dreh|Schnitt|Reel"
+    },
+    {
+     "key": "look",
+     "label": "Look",
+     "type": "select",
+     "default": "glass",
+     "options": [
+      [
+       "glass",
+       "Glas"
+      ],
+      [
+       "",
+       "Voll"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "messages",
+   "label": "iMessage-Nachrichten",
+   "group": "Listen & Widgets",
+   "desc": "Nachrichten poppen nacheinander auf und stapeln sich.",
+   "dur": 5,
+   "pos": "below",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Nachrichten",
+     "type": "lines",
+     "default": "Hast du kurz Zeit?|Das musst du sehen!"
+    },
+    {
+     "key": "title",
+     "label": "Titel",
+     "type": "text",
+     "default": "Nachrichten"
+    },
+    {
+     "key": "y",
+     "label": "Hoehe (0-1)",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.01
+    }
+   ]
+  },
+  {
+   "id": "comment-box",
+   "label": "Kommentar-Feld",
+   "group": "Listen & Widgets",
+   "desc": "Ein Kommentar-Sheet tippt dein Wort, postet es, Herz und Antwort.",
+   "dur": 5,
+   "pos": "above",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Wort",
+     "type": "text",
+     "default": "INFO"
+    }
+   ]
+  },
+  {
+   "id": "countdown-flip",
+   "label": "Countdown 3-2-1",
+   "group": "Listen & Widgets",
+   "desc": "Flip-Uhr ueber dem Kopf zaehlt runter.",
+   "dur": 3,
+   "pos": "above",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "from",
+     "label": "Start bei",
+     "type": "number",
+     "default": 3,
+     "min": 2,
+     "max": 10,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "select-resize",
+   "label": "Markieren & vergroessern",
+   "group": "Listen & Widgets",
+   "desc": "Eine Auswahlbox greift deine Zahl, ein Cursor zieht sie groesser.",
+   "dur": 3,
+   "pos": "above",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Zahl",
+     "type": "text",
+     "default": "2X"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "label": "Orbit",
+   "group": "Reels & Bilder",
+   "desc": "Deine Reels kreisen um den Kopf: vorne unten, hinten oben.",
+   "dur": 4,
+   "pos": "side",
+   "brand": true,
+   "behind": true,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "count",
+     "label": "Anzahl",
+     "type": "number",
+     "default": 6,
+     "min": 2,
+     "max": 12,
+     "step": 1
+    },
+    {
+     "key": "speed",
+     "label": "Tempo",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "key": "size",
+     "label": "Groesse",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "label": "Reels stapeln sich",
+   "group": "Reels & Bilder",
+   "desc": "Reels stapeln sich hinter dem Kopf, eins alle 0,25 s.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "size",
+     "label": "Groesse",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "lineup",
+   "label": "Kachel-Fächer",
+   "group": "Reels & Bilder",
+   "desc": "Nummerierte Kacheln faechern sich ueber dem Kopf auf.",
+   "dur": 4,
+   "pos": "above",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Kacheln",
+     "type": "lines",
+     "default": "Hook|Story|Beweis|Angebot"
+    }
+   ]
+  },
+  {
+   "id": "carousel-spin",
+   "label": "3D-Karussell",
+   "group": "Reels & Bilder",
+   "desc": "Deine Reels drehen sich im 3D-Karussell und bremsen ab.",
+   "dur": 4,
+   "pos": "side",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "count",
+     "label": "Anzahl",
+     "type": "number",
+     "default": 8,
+     "min": 3,
+     "max": 16,
+     "step": 1
+    },
+    {
+     "key": "size",
+     "label": "Groesse",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1
+    },
+    {
+     "key": "turns",
+     "label": "Umdrehungen",
+     "type": "number",
+     "default": 1.5,
+     "min": 0.5,
+     "max": 4,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "fan-build",
+   "label": "Karten-Fächer",
+   "group": "Reels & Bilder",
+   "desc": "Deine Cover werden nacheinander zu einem Faecher hinter dem Kopf.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "count",
+     "label": "Anzahl",
+     "type": "number",
+     "default": 13,
+     "min": 5,
+     "max": 20,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "phone-fan",
+   "label": "Handy-Fächer",
+   "group": "Reels & Bilder",
+   "desc": "Reels faechern sich wie Handys unter einer Headline.",
+   "dur": 4,
+   "pos": "below",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "text",
+     "label": "Headline",
+     "type": "lines",
+     "default": "Meine besten|Reels"
+    }
+   ]
+  },
+  {
+   "id": "profile-wall",
+   "label": "Profil-Wand",
+   "group": "Reels & Bilder",
+   "desc": "Dein Raster fuellt die Wand hinter dir, ein Zaehler tickt hoch.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "count",
+     "label": "Anzahl",
+     "type": "number",
+     "default": 12,
+     "min": 6,
+     "max": 30,
+     "step": 1
+    },
+    {
+     "key": "label",
+     "label": "Beschriftung",
+     "type": "text",
+     "default": "Reels"
+    }
+   ]
+  },
+  {
+   "id": "place-in-grid",
+   "label": "In das Profil-Raster",
+   "group": "Reels & Bilder",
+   "desc": "Du schrumpfst in die Mitte deines 3x3-Rasters, 8 Reels poppen drumherum.",
+   "dur": 5,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "views",
+     "label": "9 Aufrufzahlen",
+     "type": "lines",
+     "default": "12K|8K|44K|3K|19K|7K|101K|5K|23K"
+    }
+   ]
+  },
+  {
+   "id": "check-pills",
+   "label": "Karo-Raum mit Pillen",
+   "group": "Reels & Bilder",
+   "desc": "Karopapier-Raum, Reel-Boards dahinter, ein Cursor klickt Pillen an.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Pillen",
+     "type": "lines",
+     "default": "Hook|Story|CTA"
+    },
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "broll-split",
+   "label": "Split-Screen B-Roll",
+   "group": "Reels & Bilder",
+   "desc": "B-Roll oben mit Preis-Sticker, du unten.",
+   "dur": 4,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "images",
+     "label": "Bilder-Ordner",
+     "type": "images",
+     "default": ""
+    },
+    {
+     "key": "text",
+     "label": "Sticker",
+     "type": "text",
+     "default": "0 €"
+    }
+   ]
+  },
+  {
+   "id": "reel-frame",
+   "label": "Reel-Rahmen",
+   "group": "Reels & Bilder",
+   "desc": "Dein Video schrumpft zu einer Instagram-Reel-Karte.",
+   "dur": 4,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Handle",
+     "type": "text",
+     "default": "@deinname"
+    }
+   ]
+  },
+  {
+   "id": "shortcut-rain",
+   "label": "Tastatur-Regen",
+   "group": "Reels & Bilder",
+   "desc": "Tastaturtasten regnen hinter dir herunter.",
+   "dur": 4,
+   "pos": "behind",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Tasten",
+     "type": "lines",
+     "default": "Strg|C|V|Z"
+    },
+    {
+     "key": "count",
+     "label": "Anzahl",
+     "type": "number",
+     "default": 18,
+     "min": 6,
+     "max": 40,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "slow-push",
+   "label": "Langsamer Push-in",
+   "group": "Kamera & Look",
+   "desc": "Ruhige Kamerafahrt auf dein Gesicht, der Raum verschwimmt.",
+   "dur": 5,
+   "pos": "cam",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "zoom",
+     "label": "Zoom",
+     "type": "number",
+     "default": 1.3,
+     "min": 1.1,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "key": "blur",
+     "label": "Unschärfe",
+     "type": "number",
+     "default": 1.0,
+     "min": 0,
+     "max": 3,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "lean-in",
+   "label": "Punch-in auf ein Wort",
+   "group": "Kamera & Look",
+   "desc": "Schneller Zoom auf ein Wort.",
+   "dur": 1.2,
+   "pos": "cam",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "zoom",
+     "label": "Zoom",
+     "type": "number",
+     "default": 1.3,
+     "min": 1.1,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "key": "speed",
+     "label": "Tempo",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "locked-on",
+   "label": "Gesichts-Fokus",
+   "group": "Kamera & Look",
+   "desc": "Eckklammern rasten am Gesicht ein, die Kamera folgt.",
+   "dur": 3,
+   "pos": "cam",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "zoom",
+     "label": "Zoom",
+     "type": "number",
+     "default": 1.35,
+     "min": 1.1,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "key": "text",
+     "label": "Tag",
+     "type": "text",
+     "default": ""
+    }
+   ]
+  },
+  {
+   "id": "spotlight",
+   "label": "Spotlight",
+   "group": "Kamera & Look",
+   "desc": "Licht aus, nur du bleibst hell.",
+   "dur": 4,
+   "pos": "full",
+   "brand": false,
+   "behind": true,
+   "params": [
+    {
+     "key": "text",
+     "label": "Leuchtwort",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "push",
+     "label": "Zoom-Push",
+     "type": "number",
+     "default": 1.0,
+     "min": 1,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "key": "look",
+     "label": "Look",
+     "type": "select",
+     "default": "",
+     "options": [
+      [
+       "",
+       "Standard"
+      ],
+      [
+       "sparkle",
+       "Glitzer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moody",
+   "label": "Farb-Look",
+   "group": "Kamera & Look",
+   "desc": "Ein Farb-Grading ueber das Video.",
+   "dur": 4,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "grade",
+     "label": "Look",
+     "type": "select",
+     "default": "moody",
+     "options": [
+      [
+       "moody",
+       "Moody"
+      ],
+      [
+       "bw",
+       "Schwarz-Weiß"
+      ],
+      [
+       "warm",
+       "Warm"
+      ],
+      [
+       "cool",
+       "Kühl"
+      ],
+      [
+       "pop",
+       "Pop"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swipe",
+   "label": "Vorher/Nachher-Schieber",
+   "group": "Kamera & Look",
+   "desc": "Ein Schieber wischt ueber das Bild: vorher / nachher.",
+   "dur": 3,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "grade",
+     "label": "Nachher-Look",
+     "type": "select",
+     "default": "moody",
+     "options": [
+      [
+       "moody",
+       "Moody"
+      ],
+      [
+       "bw",
+       "Schwarz-Weiß"
+      ],
+      [
+       "warm",
+       "Warm"
+      ],
+      [
+       "cool",
+       "Kühl"
+      ],
+      [
+       "pop",
+       "Pop"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dot-reveal",
+   "label": "Punkt-Reveal",
+   "group": "Kamera & Look",
+   "desc": "Das Bild baut sich aus leuchtenden Punkten auf.",
+   "dur": 3,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "cell",
+     "label": "Punktgroesse",
+     "type": "number",
+     "default": 12,
+     "min": 6,
+     "max": 40,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "rabbit-hole",
+   "label": "Kaninchenbau",
+   "group": "Kamera & Look",
+   "desc": "Das Bild tunnelt sich in sich selbst, drehend.",
+   "dur": 3,
+   "pos": "full",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "ratio",
+     "label": "Verhaeltnis",
+     "type": "number",
+     "default": 0.8,
+     "min": 0.5,
+     "max": 0.95,
+     "step": 0.01
+    },
+    {
+     "key": "speed",
+     "label": "Tempo",
+     "type": "number",
+     "default": 1.0,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "key": "spin",
+     "label": "Drehung",
+     "type": "number",
+     "default": 1.0,
+     "min": 0,
+     "max": 3,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "uninstall",
+   "label": "Glitch-Uninstall",
+   "group": "Kamera & Look",
+   "desc": "Ein glitchiger Balken zerlegt das Bild.",
+   "dur": 3,
+   "pos": "full",
+   "brand": true,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Text",
+     "type": "text",
+     "default": "Alte Gewohnheit"
+    }
+   ]
+  },
+  {
+   "id": "pause-point",
+   "label": "Standbild + Pfeil",
+   "group": "Kamera & Look",
+   "desc": "Bild friert ein, ein handgezeichneter Pfeil zeigt auf dich.",
+   "dur": 3,
+   "pos": "side",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "text",
+     "label": "Beschriftung",
+     "type": "text",
+     "default": "Das bin ich"
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    },
+    {
+     "key": "label_x",
+     "label": "Label-X (0-1)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0,
+     "max": 1,
+     "step": 0.01
+    }
+   ]
+  },
+  {
+   "id": "wave-trim",
+   "label": "Wellenform-Trim",
+   "group": "Kamera & Look",
+   "desc": "Stille Teile deiner Stimme werden auf dem Bildschirm weggeschnitten.",
+   "dur": 4,
+   "pos": "above",
+   "brand": false,
+   "behind": false,
+   "params": []
+  },
+  {
+   "id": "tap",
+   "label": "Folgen-Button",
+   "group": "Kamera & Look",
+   "desc": "Ein Folgen-Button poppt auf und wechselt zu \"Folge ich\".",
+   "dur": 3,
+   "pos": "side",
+   "brand": false,
+   "behind": false,
+   "params": [
+    {
+     "key": "at",
+     "label": "Wechsel bei (Sek.)",
+     "type": "times",
+     "default": "",
+     "mode": "abs"
+    },
+    {
+     "key": "x",
+     "label": "Position X",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "key": "y",
+     "label": "Position Y",
+     "type": "number",
+     "default": 0.8,
+     "min": 0,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "key": "color",
+     "label": "Farbe",
+     "type": "color",
+     "default": ""
+    }
+   ]
+  }
+ ],
+ "groups": [
+  "Text & Schlagworte",
+  "Listen & Widgets",
+  "Reels & Bilder",
+  "Kamera & Look"
+ ]
+}
